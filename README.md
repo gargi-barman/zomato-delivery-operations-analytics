@@ -94,7 +94,7 @@ This project examines what drives delivery delays and SLA breaches for a Zomato 
 - **Missing Multiple_deliveries (993 orders):** excluded from the Multiple Deliveries pivot, which covers 44,591 orders. The dataset has no data dictionary, so Multiple_deliveries is interpreted as the rider's concurrent delivery load (0 = lowest); this is an assumption.
 - **Risk scores are assumption-based**, not derived from the data, and the data does not fully follow them. Cloudy (39%) and Fog (40%) orders breach SLA more often than Stormy (22%) or Sandstorms (23%), and High traffic (29%) breaches about as often as Medium (29%), while only Jam (46%) is clearly worse. Risk Levels are a general guide, not a precise predictor.
 - **SLA targets are illustrative assumptions**, so breach % differences between city types partly reflect the targets, not only delivery performance. The City column in the source data is a city-type label (Metropolitan / Urban / Semi-Urban), not an individual city.
-- **Small groups:** Bicycle (63 orders), Semi-Urban (164 orders) and Multiple_deliveries = 3 (361 orders) are too small to over-interpret.
+- **Small groups:** Small groups: Bicycle (63 orders) and Multiple_deliveries = 3 (361 orders) are too small to over-interpret. Semi-Urban (164 orders) has a reliable average but it is an anomaly and not a general trend.
 - **Compatibility:** XLOOKUP and UNIQUE require Excel 2021 or Microsoft 365.
 
 ## Dataset
